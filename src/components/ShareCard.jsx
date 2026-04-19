@@ -23,7 +23,7 @@ export default function ShareCard({ birthYear, country, onReset }) {
       `Temp rise: +${tempR}°C`,
       `Arctic ice: −${iceLost}% lost`,
       `Forest lost: ${frLost}M hectares`, ``,
-      `#EarthDay2026 #WhatDidEarthLookLike`, `earthtimemachine.io`,
+      `#EarthDay2026 #WhatDidEarthLookLike`, `earth-time-machine.vercel.app`,
     ].join('\n');
     navigator.clipboard.writeText(text).then(() => {
       setCopiedFacts(true);
@@ -33,7 +33,7 @@ export default function ShareCard({ birthYear, country, onReset }) {
 
   const embedCode = `<!-- Earth Time Machine: Born ${birthYear} -->
 <iframe
-  src="https://earthtimemachine.io/embed?year=${birthYear}"
+  src="https://earth-time-machine.vercel.app/embed?year=${birthYear}"
   width="400" height="280" frameborder="0"
   style="border-radius:8px;border:1px solid rgba(78,158,107,.35)"
   title="My Climate Report Card: Born ${birthYear}"
@@ -100,7 +100,7 @@ export default function ShareCard({ birthYear, country, onReset }) {
 
           <div style={{height:1,background:'linear-gradient(90deg,transparent,rgba(78,158,107,.2),transparent)',marginBottom:'1rem'}} />
           <div className="mono" style={{fontSize:'.52rem',color:'rgba(122,106,90,.4)',textAlign:'center'}}>
-            earthtimemachine.io · Earth Day 2026 · #WhatDidEarthLookLike
+            earth-time-machine.vercel.app · Earth Day 2026 · #WhatDidEarthLookLike
           </div>
         </div>
       </div>

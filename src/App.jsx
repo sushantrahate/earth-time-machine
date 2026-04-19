@@ -187,6 +187,18 @@ export default function App() {
               <div>Population — UN World Population Prospects</div>
               <div>Sea Level — CSIRO / Church & White 2011</div>
             </div>
+            <div className="mono" style={{fontSize:'.6rem',color:'rgba(122,106,90,.35)',marginTop:'2rem',letterSpacing:'.15em'}}>
+              Built for{' '}
+              <a
+                href="https://dev.to/devchallenge"
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{color:'var(--green-lt)',textDecoration:'none',borderBottom:'1px solid rgba(109,191,136,.3)'}}
+              >
+                DEV Weekend Challenge
+              </a>
+              {' '}· Earth Day Edition 2026 · #EarthDayChallenge
+            </div>
           </footer>
         </>
       )}

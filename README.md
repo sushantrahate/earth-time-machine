@@ -1,16 +1,35 @@
-# React + Vite
+# 🌍 Earth Time Machine
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> What did Earth look like when you were born?
 
-Currently, two official plugins are available:
+Enter your birth year and see exactly how the planet changed in your lifetime — CO₂ levels, temperature rise, Arctic ice loss, forest cover, sea level rise, and more. Every number anchored to your life, not abstract history.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+**Live:** https://earth-time-machine.vercel.app/
 
-## React Compiler
+**Article:** https://dev.to/sushantrahate/what-did-earth-look-like-when-you-were-born-i-built-it-to-find-out-3i8i
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19 + Vite 6
+- Tailwind CSS v4
+- Canvas 2D API (globe + charts)
+- Web Audio API (ambient sound)
+
+---
+
+## Run Locally
+
+```bash
+git clone https://github.com/sushantrahate/earth-time-machine.git
+cd earth-time-machine
+npm install
+npm run dev
+```
+
+---
+
+## Submission
+
+Built for the [DEV Weekend Challenge: Earth Day Edition 2026](https://dev.to/challenges/weekend-2026-04-16).
